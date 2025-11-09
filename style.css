@@ -1,0 +1,8 @@
+h1{ text-align: center;}
+@import url('https://fonts.googleapis.com/css2?family=Edu+NSW+ACT+Cursive:wght@400..700&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Monsieur+La+Doulaise&display=swap');
+.first{  font-family: "Edu NSW ACT Cursive", cursive;
+  font-optical-sizing: auto;}
+  .second{   font-family: "Monsieur La Doulaise",
+  font-weight: 400;} 
+  .third{ text-shadow: 2px 4px 5px rgb(0, 0, 0);}
